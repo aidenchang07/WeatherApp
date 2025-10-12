@@ -1,5 +1,6 @@
 package com.example.weatherapp.core.data.remote
 
+import com.example.weatherapp.core.data.dto.WeatherDto
 import retrofit2.http.GET
 import retrofit2.http.Query
 

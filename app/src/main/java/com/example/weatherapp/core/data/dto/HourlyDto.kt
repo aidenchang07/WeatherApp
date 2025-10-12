@@ -1,4 +1,4 @@
-package com.example.weatherapp.core.data.remote
+package com.example.weatherapp.core.data.dto
 
 import kotlinx.serialization.Serializable
 
