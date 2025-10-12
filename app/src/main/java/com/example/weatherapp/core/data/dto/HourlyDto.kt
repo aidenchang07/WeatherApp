@@ -4,6 +4,6 @@ import kotlinx.serialization.Serializable
 
 @Serializable
 data class HourlyDto(
-    val temperature_2m: List<Double>?,
-    val time: List<String>?
+    val temperature_2m: List<Double>? = null,
+    val time: List<String>? = null
 )
