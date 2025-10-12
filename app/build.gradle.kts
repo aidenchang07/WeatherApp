@@ -60,4 +60,11 @@ dependencies {
     // Retrofit
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
     implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+    // 使用AppCompatActivity
+    implementation("androidx.appcompat:appcompat:1.7.1")
+    val fragment_version = "1.8.9"
+    // 提供方便操作fragment語法糖，如supportFragmentManager.commit、activityViewModels
+    implementation("androidx.fragment:fragment-ktx:${fragment_version}")
+    // 有content {}幫你把ViewCompositionStrategy配好
+    implementation("androidx.fragment:fragment-compose:${fragment_version}")
 }
